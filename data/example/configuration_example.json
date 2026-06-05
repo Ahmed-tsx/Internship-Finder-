@@ -1,0 +1,11 @@
+{
+    "mail": "your.email@gmail.com",
+    "query": "agence événementielle",
+    "place": [48.8566, 2.3522],
+    "distance": 10000,
+    "grid_size": 5,
+    "signature": "<p><strong>Jane Doe</strong><br>Étudiante en alternance<br>your.email@gmail.com</p>",
+    "password": "your_gmail_app_password_here",
+    "subject": "Candidature spontanée - Alternance",
+    "test": true
+}
